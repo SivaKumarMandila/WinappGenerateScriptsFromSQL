@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.28307.1525
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "ExcelDownload", "ExcelDownload\ExcelDownload.vbproj", "{9ADA7B61-3983-48D0-932B-BA4E77CECBC8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9ADA7B61-3983-48D0-932B-BA4E77CECBC8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9ADA7B61-3983-48D0-932B-BA4E77CECBC8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9ADA7B61-3983-48D0-932B-BA4E77CECBC8}.Debug|x64.ActiveCfg = Debug|x64
+		{9ADA7B61-3983-48D0-932B-BA4E77CECBC8}.Debug|x64.Build.0 = Debug|x64
+		{9ADA7B61-3983-48D0-932B-BA4E77CECBC8}.Debug|x86.ActiveCfg = Debug|x86
+		{9ADA7B61-3983-48D0-932B-BA4E77CECBC8}.Debug|x86.Build.0 = Debug|x86
+		{9ADA7B61-3983-48D0-932B-BA4E77CECBC8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9ADA7B61-3983-48D0-932B-BA4E77CECBC8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9ADA7B61-3983-48D0-932B-BA4E77CECBC8}.Release|x64.ActiveCfg = Release|x64
+		{9ADA7B61-3983-48D0-932B-BA4E77CECBC8}.Release|x64.Build.0 = Release|x64
+		{9ADA7B61-3983-48D0-932B-BA4E77CECBC8}.Release|x86.ActiveCfg = Release|x86
+		{9ADA7B61-3983-48D0-932B-BA4E77CECBC8}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {35A0A437-B44E-4CB9-88F1-D8A2AAFB7EEE}
+	EndGlobalSection
+EndGlobal
